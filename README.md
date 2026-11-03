@@ -1,5 +1,5 @@
 # 🩺 Early Disease Detection System
-An AI-powered Multi Disease Prediction System that predicts diseases using Machine Learning and Deep Learning models. The project includes prediction modules for Heart Disease, Liver Disease, Chronic Kidney Disease (CKD), Symptom-Based Disease Detection, and Lung Disease Detection from X-ray images.
+An AI-powered Multi Disease Prediction System that predicts diseases using Machine Learning and Deep Learning models. The project includes prediction modules for Heart Disease, Liver Disease, Symptom-Based Disease Detection, and Lung Disease Detection from X-ray images.
 
 ## Live Demo
 🔗 https://multi-disease-prediction-system-4cjmzayxdsdpcciorjtsvw.streamlit.app
@@ -99,13 +99,12 @@ cd Early-Disease-Detection
 Install Dependencies
 pip install -r requirements.txt
 ▶️ Run the Project
-python app.py
+streamlit run app.py
 
 ## 📈 Model Performance
 Disease	Algorithm
 Heart Disease	Machine Learning
 Liver Disease	Machine Learning
-CKD	Machine Learning
 Symptom Detection	Machine Learning
 Lung Disease	Deep Learning (PyTorch CNN)
 
